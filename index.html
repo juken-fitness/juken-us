@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Juken Fitness</title>
+    <!-- Google Fonts: Montserrat (Weight 900 for logo/headings) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .font-montserrat { font-family: 'Montserrat', sans-serif; }
+        .navy-bg { background-color: #1a2a44; }
+        .text-navy { color: #1a2a44; }
+        .bg-accent { background-color: #fdf2f2; }
+        .bg-success-accent { background-color: #f0f9ff; }
+        .logo-text { font-family: 'Montserrat', sans-serif; text-transform: none; }
+        
+        /* 写真を円形にトリミングするスタイル */
+        .profile-img-circle {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center 20%; 
+            border: 4px solid white;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-sans leading-relaxed">
+
+    <!-- Header -->
+    <nav class="p-6 border-b">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <h1 class="logo-text text-2xl tracking-tighter text-navy font-black">Juken Fitness</h1>
+            <a href="https://juken-fitness.github.io/juken-checker/" class="text-xs font-bold border border-navy-bg px-4 py-2 rounded-full hover:bg-gray-100 transition">AI診断に戻る</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <article class="max-w-2xl mx-auto px-6 py-16">
+        
+        <!-- Story Section -->
+        <header class="mb-12">
+            <h2 class="text-3xl font-black mb-6 text-navy italic">受験勉強を、<br>「科学的」に加速させる。</h2>
+            <p class="text-gray-600">
+                部活を引退し、机に向かう時間が増える受験期。多くの受験生が「体重の増加」と「集中力の低下」という二重の課題に直面します。Juken Fitnessは、運動科学の力でこの課題を解決するために生まれました。
+            </p>
+        </header>
+
+        <!-- Evidence 1: Obesity Risk -->
+        <section class="mb-10">
+            <h3 class="text-xl font-bold mb-4 flex items-center text-navy">
+                <span class="w-8 h-1 bg-red-500 mr-3"></span>
+                一生を左右する「受験太り」の真実
+            </h3>
+            <p class="mb-4 text-sm leading-7 text-gray-700">
+                最新の科学的エビデンス（Nature, 2008他）では、人間の**脂肪細胞の「数」は思春期に確定し、大人になってから減ることはない**ことが示されています。
+            </p>
+            <p class="bg-accent p-6 rounded-xl border-l-4 border-red-500 text-sm font-bold">
+                「受験太り」は単なる一時的な変化ではありません。この時期の不摂生は、一生「脂肪を溜め込みやすい体質」を作ってしまうリスクを孕んでいます。
+            </p>
+        </section>
+
+        <!-- Evidence 2: Exercise & Brain -->
+        <section class="mb-16">
+            <h3 class="text-xl font-bold mb-4 flex items-center text-navy">
+                <span class="w-8 h-1 bg-blue-500 mr-3"></span>
+                運動は「学力向上」の最強のブースト
+            </h3>
+            <div class="space-y-4 text-sm leading-7 text-gray-700">
+                <p>
+                    「運動すると勉強時間が減る」というのは大きな誤解です。ハーバード大学医学部のジョン・J・レイティ博士の研究によれば、**運動直後には脳由来神経栄養因子（BDNF）が放出され、脳の記憶を司る「海馬」の細胞が活性化される**ことが証明されています。
+                </p>
+                <div class="bg-success-accent p-6 rounded-xl border-l-4 border-blue-500 font-bold text-blue-800">
+                    運動により放出されるBDNFは「脳の肥料」とも呼ばれ、記憶定着率を向上させ、集中力を司るドーパミンの分泌も促します。つまり、適度な運動は勉強の敵ではなく、学習効率を最大化する最強の戦略なのです。
+                </div>
+            </div>
+        </section>
+
+        <!-- Representative Profile Section -->
+        <section class="bg-gray-50 rounded-3xl p-8 mb-16 border border-gray-100 shadow-sm">
+            <h3 class="font-montserrat text-xl font-black mb-10 text-center text-navy tracking-widest uppercase">Representative Profile</h3>
+            
+            <div class="flex flex-col items-center">
+                <!-- プロフィール画像を profile.jpeg に指定 -->
+                <div class="mb-8">
+                    <img src="profile.jpeg" alt="高波佑一朗" class="profile-img-circle">
+                </div>
+                
+                <div class="text-center mb-8">
+                    <p class="text-2xl font-bold mb-1">髙波 佑一朗</p>
+                    <p class="text-sm font-bold text-blue-600">サッカー指導者 / フィットネストレーナー</p>
+                </div>
+
+                <div class="space-y-6 text-sm leading-7 text-gray-700">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <p class="font-bold text-navy mb-3 border-b border-blue-100 pb-1 italic">経歴と実績</p>
+                        <p>立命館大学スポーツ健康科学部卒業。現在はドイツを拠点に、サッカー指導者およびフィットネストレーナーとして活動中。最先端のスポーツ科学に基づいたコンディショニング理論を追求し、幅広い年代への指導経験を経て、受験生に特化した「Juken Fitness」を確立しました。</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-red-50">
+                        <p class="font-bold text-red-600 mb-3 border-b border-red-100 pb-1 italic">私の原体験：合計30kgの増量と挫折</p>
+                        <p>私自身、凄絶な「受験太り」の当事者でした。**高校受験で10kg、さらに大学受験では20kg。合計30kgも太ってしまったのです。**</p>
+                        <p class="mt-3 leading-relaxed">念願の合格を掴んだはずの新生活。しかし待っていたのは、太ったことを周囲からいじられ続け、自信を失い、嫌な思いをし続ける毎日でした。鏡を見るのも嫌になり、新しい環境に心から自信を持って飛び込むことができなかった。あの苦しみは今も忘れません。</p>
+                    </div>
+
+                    <div class="p-4 text-center italic text-navy font-bold text-sm md:text-base">
+                        「合格のその先にある新生活を、最高に輝く状態で迎えてほしい」<br>
+                        この一心で、私の持つすべての知見を、日本の受験生に捧げます。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <div class="text-center">
+            <p class="font-montserrat text-xs font-black text-gray-400 mb-4 uppercase tracking-widest">Free Diagnosis</p>
+            <h3 class="text-xl font-bold mb-8 text-navy leading-tight">まずはあなたの「リスク」を<br>今すぐ可視化する</h3>
+            <a href="https://juken-fitness.github.io/juken-checker/" class="inline-block navy-bg text-white font-bold py-5 px-12 rounded-2xl shadow-xl hover:opacity-90 transition transform hover:-translate-y-1">
+                AI活動量診断を受ける
+            </a>
+            <p class="mt-4 text-[10px] text-gray-400 uppercase tracking-widest">Diagnosis via External Site</p>
+        </div>
+    </article>
+
+    <footer class="py-12 border-t text-center text-xs text-gray-400">
+        © <span class="logo-text font-bold">Juken Fitness</span> | Professional Conditioning Support
+    </footer>
+
+</body>
+</html>
